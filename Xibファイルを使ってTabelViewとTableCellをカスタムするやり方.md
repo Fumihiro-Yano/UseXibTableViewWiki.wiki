@@ -16,4 +16,8 @@
 
 ### 手順4
   TableViewController.xibのFile's Ownerのclassを手順1で作成したクラスにする。
-  ![TableViewFile'sOwnerClass](https://github.com/Fumihiro-Yano/UseXibTableViewWiki.wiki/images/TableViewFile'sOwnerClass.png)
+  ![TableViewFile'sOwnerClass](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TableViewFile'sOwnerClass.png)
+
+### 手順5
+  TableViewControllerのViewとFile'sOwnerを結んでdataSourceとdelegateを設定する。
+![dataSoruce・delegate](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TabelView[delegate/datesorce].png)
