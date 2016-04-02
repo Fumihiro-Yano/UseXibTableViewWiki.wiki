@@ -16,4 +16,4 @@
 
 ### 手順4
   TableViewController.xibのFile's Ownerのclassを手順1で作成したクラスにする。
-  
+  ![TableViewFile'sOwnerClass](https://github.com/Fumihiro-Yano/UseXibTableViewWiki.wiki/images/TableViewFile'sOwnerClass.png)
