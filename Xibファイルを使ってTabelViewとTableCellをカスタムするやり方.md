@@ -19,5 +19,13 @@
   ![TableViewFile'sOwnerClass](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TableViewFile'sOwnerClass.png)
 
 ### 手順5
-  TableViewControllerのViewとFile'sOwnerを結んでdataSourceとdelegateを設定する。
-![dataSoruce・delegate](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TabelView[delegate/datesorce].png)
+  TableViewController.xibのViewとFile'sOwnerを結んでdataSourceとdelegateを設定する。
+![dataSoruce・delegate](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/delegate_datasource.png)
+
+### 手順6
+  TableViewController.xibのIdentity inspectorの設定が画像のようになっていることを確認する。
+  ![identity inspector](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TableViewIdentity inspector.png)
+
+### 手順7
+  TableViewCell.xibのCellViewのclassを手順3で作成したクラスにする。
+  ![TableViewCell Class](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TableView_ViewClass.png)
