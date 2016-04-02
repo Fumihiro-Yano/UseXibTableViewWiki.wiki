@@ -1,1 +1,1 @@
-[Xibファイルを使ってTabelViewとTableCellをカスタムするやり方](a)
+[Xibファイルを使ってTabelViewとTableCellをカスタムするやり方](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/Xib%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6TabelView%E3%81%A8TableCell%E3%82%92%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%81%99%E3%82%8B%E3%82%84%E3%82%8A%E6%96%B9)
