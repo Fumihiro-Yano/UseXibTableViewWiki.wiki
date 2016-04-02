@@ -29,3 +29,21 @@
 ### 手順7
   TableViewCell.xibのCellViewのclassを手順3で作成したクラスにする。
   ![TableViewCell Class](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TableView_ViewClass.png)
+
+### 手順8
+  TableViewController.swifのviewDidLoad()で使うcellの設定。
+
+  viewDidLoad()
+```
+  self.tableView.registerNib(UINib(nibName: "TestTableViewCell", bundle: nil), forCellReuseIdentifier: "TestTableViewCell")
+```
+
+override func tableView(tableView: UITableView, cellForRowAtIndexPath indexPath: NSIndexPath) -> UITableViewCell 
+ないでcellのインスタンスを作成する。
+
+```
+let cell : TestTableViewCell = tableView.dequeueReusableCellWithIdentifier("TestTableViewCell") as! TestTableViewCell
+```
+
+参考：TableViewControllerクラス
+![TableViewController](https://github.com/Fumihiro-Yano/UseXibTableViewWiki/wiki/images/TableViewController.png)
